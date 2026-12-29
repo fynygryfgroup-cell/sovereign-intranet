@@ -6,7 +6,7 @@
 
 ## SECTION 1: THE V3.1 ANATOMY
 
-Every MRA, document, or transaction follows one exact string format:
+Every CAR, document, or transaction follows one exact string format:
 
 ```
 [PREFIX][RADIAL]-[ENTITY]-[SEQUENCE]-[Descriptor]-v[VERSION]-[STATE]
@@ -22,8 +22,8 @@ Every MRA, document, or transaction follows one exact string format:
 | VERSION | -v[N] | -v1 |
 | STATE | Contextual suffix | -a |
 
-### 1.2 The MRA Routing Extension
-For physical MRA files, the extension acts as the physical router:
+### 1.2 The CAR Routing Extension
+For physical CAR files, the extension acts as the physical router:
 `.mra.DLR01.md` through `.mra.DTS07.md`
 
 ## SECTION 2: DASH SUPREMACY

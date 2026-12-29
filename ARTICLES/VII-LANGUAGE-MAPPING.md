@@ -27,7 +27,7 @@ Pipeline: `English MRA -> TypeScript extraction -> YAML canonical -> D1 + Archiv
 - ALL TEXT: Montserrat only
 - Display/Headers: ALL CAPS
 - BANNED: Times New Roman, Hanken Grotesk (wait, Hanken is allowed per DLR00), Courier New
-- Zero bold/italic in MRAs
+- Zero bold/italic in CARs
 
 ---
 

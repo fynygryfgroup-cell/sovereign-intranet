@@ -11,7 +11,7 @@
 |---------|------|-------------|
 | FynyGryf Group | Commercial Operations | FYNYGRYF TOWER |
 | Civitas Vault | Governance / Interceptor | SOVEREIGNTY TOWER |
-| RTFCT Ops | External Product / Evidence | OPS TOWER |
+| EXFCT Ops | External Product / Evidence | OPS TOWER |
 
 ### 1.2 Data Ownership Rules
 - FYNYGRYF GROUP holds operational data

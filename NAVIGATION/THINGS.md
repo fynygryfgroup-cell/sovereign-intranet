@@ -18,7 +18,7 @@ KNOW-07-00-0001-DSSN-Birthing-v2-PROVISIONAL
 
 ## Public Templates
 - [Project Shard Template](../TEMPLATES/project-shard.md)
-- [MRA Canonical Header](../TEMPLATES/mra-header.md)
+- [CAR Canonical Header](../TEMPLATES/mra-header.md)
 
 ## DATACRON Search
 *[Pending: Embed search interface or link to dashboard]*

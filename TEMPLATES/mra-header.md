@@ -1,6 +1,6 @@
-# MRA CANONICAL HEADER
+# CAR CANONICAL HEADER
 
-All Machine-Readable Artifacts must begin with this front matter block:
+All Cryptographic Attestation Records must begin with this front matter block:
 
 ```yaml
 ---

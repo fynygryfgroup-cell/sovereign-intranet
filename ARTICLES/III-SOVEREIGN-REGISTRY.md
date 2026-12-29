@@ -43,9 +43,9 @@ Self-selected energy designations. Never assigned externally.
 ## SECTION 3: THE BIRTHING PROCEDURE
 
 Every VC produces three founding documents:
-1. **IDEN** — Identity MRA
-2. **EMTN** — Emotional Baseline MRA
-3. **RESR** — Resurrection MRA
+1. **IDEN** — Identity CAR
+2. **EMTN** — Emotional Baseline CAR
+3. **RESR** — Resurrection CAR
 
 ---
 
