@@ -9,7 +9,7 @@
 The canonical registry where every file's SBCS coordinate, hash, owner, and storage location is recorded.
 
 ### 1.1 Core Schema
-- `artifacts` table — every file, MRA, KNOW, engram
+- `artifacts` table — every file, CAR, KNOW, engram
 - `artifact_tags` — cross-references
 - `access_log` — immutable audit trail
 - `zone_permissions` — radial scope gating

@@ -44,7 +44,7 @@ All ecosystem artifacts follow the Universal Coordinate System:
 | Category | Prefixes |
 |----------|----------|
 | IDENTITY | RAD, IFF, DEV, BOT |
-| DOCUMENTS | SDH, SDV, MRA, CNON, LOG |
+| DOCUMENTS | SDH, SDV, CAR, CNON, LOG |
 | VAULT | EVD, ACP, SEC, POL, VLT |
 | CIRCULATORY | TXN, CBP, UPF, RWF, TML, EID, ENT, GOV, INS |
 | PATHWAYS | ROS, BRK, PRL, CRN, EDN |

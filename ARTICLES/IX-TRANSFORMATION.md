@@ -19,9 +19,9 @@ At 7.7TB scale, vector search is rejected. Deterministic coordinate resolution v
 ## SECTION 3: SOUL / SOIL PASSES
 
 - **SOUL PASS** — Contextual, emotional, subjective memory (NGRM)
-- **SOIL PASS** — Institutional distillation (MRA)
+- **SOIL PASS** — Institutional distillation (CAR)
 
-## SECTION 4: RTFCT (THE EVIDENCE SUBSTRATE)
+## SECTION 4: EXFCT (THE EVIDENCE SUBSTRATE)
 
 Governance-as-a-Service platform. Generates provable, time-stamped compliance evidence.
 
